@@ -1,93 +1,131 @@
-# demeter
+# Demeter Template Design Overview
 
+This README provides an overview of the design elements and features implemented in the Demeter template.
 
+## Design Features
 
-## Getting started
+The template includes designs for various page types and elements, including:
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+1. Front matter pages:
+   - Half-title page
+   - Title page
+   - Copyright page
+   - Table of Contents (TOC)
+   - Dedication page
+   - Epigraph page
+   - Frontispiece
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+2. Body content pages:
+   - Part pages
+   - Chapter pages
+   - Unnumbered sections
 
-## Add your files
+3. Back matter pages:
+   - Endmatter pages
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
+4. Special content elements:
+   - Learning objectives
+   - Outlines
+   - Focus questions
+   - Notes (including short notes)
+   - Worked examples
+   - Self-reflection activities
+   - Reminders
+   - Warnings
+   - Tips
+   - Case studies
+   - Biographies
+   - Extracts (prose and poetry)
+   - Summary sections
+   - Review activities
+   - References
+   - Further reading
 
-```
-cd existing_repo
-git remote add origin https://gitlab.coko.foundation/ketty/ketty-templates/demeter.git
-git branch -M main
-git push -uf origin main
-```
+## Part Design
 
-## Integrate with your tools
+Parts are designed with the following features:
+- A full-bleed image that extends to the top and left edge of the page
+- The part title is rotated 90 degrees and positioned on the right side of the page
+- The part number is displayed in white text on a colored background
+- The part title uses large, uppercase text
 
-- [ ] [Set up project integrations](https://gitlab.coko.foundation/ketty/ketty-templates/demeter/-/settings/integrations)
+## Chapter Design
 
-## Collaborate with your team
+Chapters are designed with the following features:
+- A chapter number displayed in a rotated box on the left side of the page
+- The chapter title uses a large font size and is left-aligned
+- A "content opener image" can be included at the top of the chapter
+- Special sections like learning objectives and outlines are styled distinctly
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/ee/user/project/merge_requests/merge_when_pipeline_succeeds.html)
+## Fonts
 
-## Test and Deploy
+The template uses two main font families:
 
-Use the built-in continuous integration in GitLab.
+1. "Crimson Pro" (serif):
+   - Used for body text and some headings
+   - Various weights and styles (regular, italic, bold)
+   - Base font size: 13px
+   - Line height: 19px
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/index.html)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+2. "Jost" (sans-serif):
+   - Used for headings, captions, and special elements
+   - Various weights (300, 400, 500, 600)
+   - Sizes vary depending on the element
 
-***
+Additional typographic features:
+- Small caps are used for certain elements
+- Different font sizes and styles are applied to various content types (e.g., tables, footnotes, marginal notes)
 
-# Editing this README
+## Page Layout
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+- Page size: 178mm x 254mm
+- Margins: Top and bottom margins are 76px, with varying left and right margins
+- Running headers and footers are included with different layouts for left and right pages
+- Special handling for blank pages and first pages of sections
 
-## Suggestions for a good README
+## General Features
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+1. Headings:
+   - Supports h1 to h6 heading levels
+   - h1: Used for main titles, 42px, Jost font
+   - h2: Uppercase, 13px, Jost font, colored background
+   - h3: Uppercase, 13px, Jost font
+   - h4: Crimson Pro font, bold
+   - h5: Crimson Pro font, italic and bold
+   - h6: Crimson Pro font, italic
+   - All headings are set to avoid breaks after them
 
-## Name
-Choose a self-explaining name for your project.
+2. Lists:
+   - Unordered lists (ul) use disc bullets
+   - Ordered lists (ol) use decimal numbering
+   - Indentation of 13px for list items
+   - Nested lists are supported
+   - Special styling for bibliographies and indexes
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+3. Figures:
+   - Full-width figures with centered captions
+   - Figures are set to avoid breaks inside them
+   - Captions use 10.4px font size
+   - Images within figures are set to a maximum width of 100%
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+4. Tables:
+   - Full-width tables with borders
+   - Jost font, 10px size for table content
+   - Styled headers with bold text and colored background
+   - Support for captions (table-caption class)
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+5. Code blocks:
+   - Monospace font (Inconsolata)
+   - Light gray background
+   - Preserved whitespace and line breaks
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+6. Blockquotes:
+   - Indented design
+   - Support for source citations
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+7. Footnotes and Sidenotes:
+   - Smaller font size (10.4px)
+   - Sidenotes float to the right or left depending on the page
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+8. Cross-references:
+   - Automatic page number insertion for internal links
