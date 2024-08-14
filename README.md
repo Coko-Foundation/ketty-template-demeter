@@ -80,8 +80,32 @@ Additional typographic features:
 
 - Page size: 178mm x 254mm
 - Margins: Top and bottom margins are 76px, with varying left and right margins
-- Running headers and footers are included with different layouts for left and right pages
 - Special handling for blank pages and first pages of sections
+
+### Running Headers and Footers
+
+The template includes running headers and footers with different layouts for various page types:
+
+1. Chapter pages:
+   - Left pages:
+     - Top center: Displays the current h1-level heading (chapter title)
+     - Bottom center: Page number
+   - Right pages:
+     - Top center: Displays the current h1-level heading (chapter title)
+     - Bottom center: Page number
+   - First page of each chapter: No running header, only page number at bottom center
+
+2. Front matter pages (e.g. preface):
+   - Similar to chapter pages, but using the front matter section title
+
+General styling for running headers and footers:
+- Font: Jost (sans-serif)
+- Top center text: Uppercase with letter-spacing of 0.07em
+- Text alignment: Left on left pages, right on right pages
+- Font size: 10px for page numbers
+
+The running headers use a string-set property to dynamically capture and display the current h1-level heading, ensuring that the correct chapter or section title is shown on each page.
+
 
 ## General Features
 
