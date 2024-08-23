@@ -8542,3 +8542,12 @@ section.backcover figure img {
   padding: 0;
 }
 
+/*update the folio location*/
+
+.pagedjs_left_page .pagedjs_margin-bottom-center .pagedjs_margin-content {
+  margin-left: 40mm;
+}
+
+.pagedjs_right_page .pagedjs_margin-bottom-center .pagedjs_margin-content {
+  margin-right: 40mm;
+}
