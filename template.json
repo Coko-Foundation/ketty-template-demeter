@@ -8,9 +8,21 @@
       "epub": {
         "file": "demeter.css"
       },
-      "pagedjs": {
+      "pagedjs": 	
+      [
+        {
+          "trimSize": "8.5x11",
           "file": "demeter.css"
-      }
+        },
+        {
+          "trimSize": "6x9",
+          "file": "demeter.css"
+        },
+        {
+          "trimSize": "5.5x8.5",
+          "file": "demeter.css"
+        }
+      ]
     }
   }
   
