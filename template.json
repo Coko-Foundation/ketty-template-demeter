@@ -4,25 +4,13 @@
     "author": "TBA",
     "license": "TBA",
     "platform": "ketida",
-    "thumbnailFile": "demeter.png",
     "target": {
       "epub": {
-        "file": "demeter-epub.css"
+        "file": "demeter.css"
+      },
+      "pagedjs": {
+          "file": "demeter.css"
       }
-    //   "pagedjs": [
-    //     {
-    //       "trimSize": "8.5x11",
-    //       "file": "eclypse-us-letter.css"
-    //     },
-    //     {
-    //       "trimSize": "6x9",
-    //       "file": "eclypse-us-trade.css"
-    //     },
-    //     {
-    //       "trimSize": "5.5x8.5",
-    //       "file": "eclypse-digest.css"
-    //     }
-    //   ]
     }
   }
   
