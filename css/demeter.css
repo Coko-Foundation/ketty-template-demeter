@@ -535,19 +535,19 @@ h6 {
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
@@ -555,19 +555,19 @@ h6 {
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
@@ -577,19 +577,19 @@ h6 {
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
@@ -597,83 +597,83 @@ h6 {
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
 @page chapter:first {
   @top-center {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
 @page chapter:blank {
   @top-center {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
-    content: none;
+    content: normal;
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
@@ -683,19 +683,19 @@ h6 {
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
@@ -703,19 +703,19 @@ h6 {
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
@@ -725,19 +725,19 @@ h6 {
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
@@ -745,503 +745,503 @@ h6 {
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
 @page frontmatter:first {
   @top-center {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
 @page frontmatter:blank {
   @top-center {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
-    content: none;
+    content: normal;
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
 @page toc:first {
   @top-center {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
-    content: none;
+    content: normal;
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
 @page cover {
   @top-center {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
-    content: none;
+    content: normal;
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
 @page previous-publications {
   @top-center {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
-    content: none;
+    content: normal;
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
 @page copyright {
   @top-center {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
-    content: none;
+    content: normal;
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
 @page dedication {
   @top-center {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
-    content: none;
+    content: normal;
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
 @page epigraph {
   @top-center {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
-    content: none;
+    content: normal;
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
 @page frontispiece {
   @top-center {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
-    content: none;
+    content: normal;
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
 @page half-title-page {
   @top-center {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
-    content: none;
+    content: normal;
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
 @page title-page {
   @top-center {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
-    content: none;
+    content: normal;
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
 @page part {
   @top-center {
-    content: none;
+    content: normal;
   }
 
   @top-left {
-    content: none;
+    content: normal;
   }
 
   @top-right {
-    content: none;
+    content: normal;
   }
 
   @top-left-corner {
-    content: none;
+    content: normal;
   }
 
   @top-right-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-center {
-    content: none;
+    content: normal;
   }
 
   @bottom-left {
-    content: none;
+    content: normal;
   }
 
   @bottom-right {
-    content: none;
+    content: normal;
   }
 
   @bottom-left-corner {
-    content: none;
+    content: normal;
   }
 
   @bottom-right-corner {
-    content: none;
+    content: normal;
   }
 }
 
@@ -5908,7 +5908,7 @@ p + p > img:first-child {
 
 .index a:last-of-type::after,
 .reference-index a:last-of-type::after {
-  content: none;
+  content: normal;
 }
 
 .sidenote {
@@ -6840,7 +6840,11 @@ section.component-front h1 {
   position: absolute;
   top: -87.33858px;
   left: -23mm;
-  right: calc((0mm + 40mm + 3mm) * -1);
+
+  /* [julientaq] this rule is not taken into account in the css, i comment it to make sure we don’t forget about it in the future*/
+
+  /* right: calc((0mm + 40mm + $opener-image-bleed) * -1); */
+
   height: 391.33858px;
   margin: 0;
   max-width: none;
@@ -8367,22 +8371,12 @@ div.further-reading ul li {
   text-indent: -13px;
 }
 
-/*i don’t understand the reason why the columns are set like this. it shouldn’t be the case*/
-/*i kind of fixed it but the whole setup should be remade*/
-.pagedjs_left_page .pagedjs_margin-top {
-  grid-template-columns: 40mm 1fr 0mm !important;
+.pagedjs_margin-top {
+  grid-template-columns: 40mm 1fr 40mm !important;
 }
 
-.pagedjs_right_page .pagedjs_margin-top {
-  grid-template-columns: 0mm 1fr 40mm !important;
-}
-
-.pagedjs_right_page .pagedjs_margin-bottom {
-  grid-template-columns: 40mm 1fr 0mm !important;
-}
-
-.pagedjs_right_page .pagedjs_margin-bottom {
-  grid-template-columns: 0mm 1fr 40mm !important;
+.pagedjs_margin-bottom {
+  grid-template-columns: 40mm 1fr 40mm !important;
 }
 
 @page :left {
@@ -8392,12 +8386,7 @@ div.further-reading ul li {
     letter-spacing: 0.07em;
     font-family: "Jost", sans-serif;
     margin-top: 38px;
-    height: 1.2em;
-    text-overflow: ellipsis;
     text-align: left;
-    overflow: hidden !important;
-    white-space: nowrap !important;
-    text-overflow: ellipsis !important;
   }
 
   @bottom-center {
@@ -8407,14 +8396,6 @@ div.further-reading ul li {
   }
 }
 
-.pagedjs_margin-top .pagedjs_margin-content::after {
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
-  white-space: nowrap;
-  text-overflow: ellipsis;
-}
-
 @page :right {
   @top-center {
     text-transform: uppercase;
@@ -8422,10 +8403,6 @@ div.further-reading ul li {
     letter-spacing: 0.07em;
     font-family: "Jost", sans-serif;
     margin-top: 38px;
-    height: 2em;
-    overflow: hidden;
-    white-space: nowrap;
-    text-overflow: ellipsis;
     text-align: right;
   }
 
@@ -8496,6 +8473,13 @@ section.copyright_page.component-front h2 {
   }
 }
 
+.pagedjs_backcover_page.pagedjs_right_page .pagedjs_area {
+  padding: 0 !important;
+}
+.pagedjs_backcover_page.pagedjs_left_page .pagedjs_area {
+  padding: 0 !important;
+}
+
 section.backcover {
   page: backcover;
   margin: 0;
@@ -8528,26 +8512,7 @@ section.backcover figure {
   margin: 0;
   position: absolute;
   top: 0;
-  right: 0;
+  right: -40mm;
   bottom: 0;
   left: 0;
-}
-
-section.backcover figure img {
-  min-width: 100%;
-  object-fit: cover;
-}
-
-.pagedjs_backcover_page .pagedjs_area {
-  padding: 0;
-}
-
-/*update the folio location*/
-
-.pagedjs_left_page .pagedjs_margin-bottom-center .pagedjs_margin-content {
-  margin-left: 40mm;
-}
-
-.pagedjs_right_page .pagedjs_margin-bottom-center .pagedjs_margin-content {
-  margin-right: 40mm;
 }
