@@ -101,7 +101,7 @@ hgroup,
 menu,
 nav,
 section {
-  display: block;
+  /* display: block; */
 }
 
 body {
@@ -5713,8 +5713,8 @@ section.cover {
   right: 0;
   bottom: 0;
   left: 0;
-  break-after: recto;
-  break-before: recto;
+  /* break-after: recto; */
+  /* break-before: recto; */
 }
 
 section.cover img,
@@ -5785,7 +5785,7 @@ section.cover img:only-child {
 figure,
 .figure {
   clear: both;
-  float: bottom;
+  /* float: bottom; */
   margin: 19px 0;
   break-inside: avoid;
   background-color: inherit;
@@ -6244,7 +6244,6 @@ p + .toc nav ol {
   .pagedjs_pages {
     display: flex;
     width: calc(var(--pagedjs-width) * 2);
-    flex: 0;
     flex-wrap: wrap;
     margin: 0 auto;
   }
@@ -6268,27 +6267,6 @@ p + .toc nav ol {
 
   .pagedjs_pagebox {
     box-shadow: 0 0 0 1px var(--color-pageBox);
-  }
-
-  .pagedjs_left_page {
-    z-index: 20;
-    width: calc(
-      var(--pagedjs-bleed-left) + var(--pagedjs-pagebox-width)
-    ) !important;
-  }
-
-  .pagedjs_left_page .pagedjs_bleed-right .pagedjs_marks-crop {
-    border-color: transparent;
-  }
-
-  .pagedjs_left_page .pagedjs_bleed-right .pagedjs_marks-middle {
-    width: 0;
-  }
-
-  .pagedjs_right_page {
-    z-index: 10;
-    position: relative;
-    left: calc(var(--pagedjs-bleed-left) * -1);
   }
 
   .pagedjs_margin-top-left-corner-holder,
@@ -8427,6 +8405,10 @@ section.copyright_page.component-front h2 {
 
 .backcover {
   page: backcover;
+  color: orange;
+  break-before: left;
+  & img {
+  }
 }
 
 @page backcover {
@@ -8480,39 +8462,41 @@ section.copyright_page.component-front h2 {
   padding: 0 !important;
 }
 
-section.backcover {
-  page: backcover;
-  margin: 0;
-  padding: 0;
-  position: absolute;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  break-after: recto;
-  break-before: recto;
-}
-
 section.backcover figure {
-  margin: 0;
-  padding: 0;
   width: 100%;
   height: 100%;
-}
-
-section.backcover img,
-section.backcover img:only-child {
-  height: 100%;
   margin: 0;
-  max-width: 100%;
-  width: 100%;
-}
-
-section.backcover figure {
-  margin: 0;
+  padding: 0;
+  object-fit: contain;
   position: absolute;
   top: 0;
-  right: -40mm;
-  bottom: 0;
-  left: 0;
+
+  & img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  & figcaption {
+    display: none;
+  }
+}
+
+/* section.backcover figure { */
+/*   margin: 0; */
+/*   padding: 0; */
+/*   width: 100%; */
+/*   height: 100%; */
+/* backcover figure { */
+/*   margin: 0; */
+/*   position: absolute; */
+/*   top: 0; */
+/*   right: -40mm; */
+/*   bottom: 0; */
+/*   left: 0; */
+/* } */
+
+.note-callout {
+  font-size: 0.8em;
+  vertical-align: super;
+  line-height: 0.4;
 }
