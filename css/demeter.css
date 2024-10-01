@@ -8459,7 +8459,7 @@ section.copyright_page.component-front h2 {
 .pagedjs_backcover_page.pagedjs_left_page .pagedjs_area {
   padding: 0 !important;
 }
-section.backvover {
+section.backcover {
 }
 section.backcover figure {
   break-before: left;
@@ -8469,8 +8469,9 @@ section.backcover figure {
   height: unset;
   margin: 0;
   padding: 0;
-
-  & img {
+}
+section.backcover figure img {
+  object-fit: cover;
     max-width: unset !important;
     max-height: unset !important;
     margin: 0 !important;
@@ -8479,10 +8480,10 @@ section.backcover figure {
     top: calc(var(--pagedjs-margin-top) * -1);
     left: -40mm;
     position: absolute;
-  }
-  & figcaption {
+}
+ 
+section.backcover figure figcaption {
     display: none;
-  }
 }
 
 .note-callout {
