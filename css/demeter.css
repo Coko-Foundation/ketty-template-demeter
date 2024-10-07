@@ -8409,7 +8409,6 @@ section.copyright_page.component-front h2 {
 }
 
 @page backcover {
-  background: orange;
   margin: 0;
   padding: 0;
   @top-center {
@@ -8486,7 +8485,7 @@ section.backcover figure figcaption {
     display: none;
 }
 
-.note-callout {
+.note-callout {j
   font-size: 0.8em;
   vertical-align: super;
   line-height: 0.4;
