@@ -8229,8 +8229,8 @@ div.summary {
 
 div.summary[data-split-original="true"] h2:first-child,
 div.summary[data-split-original="true"] h3:first-child {
-  background-color: black;
-  width: 184mm;
+  /* background-color: black; */
+  /* width: 184mm; */
 }
 
 .pagedjs_left_page div.summary[data-split-original="true"] h2:first-child,
